@@ -1,1 +1,1 @@
-GPS
+sidebar content
